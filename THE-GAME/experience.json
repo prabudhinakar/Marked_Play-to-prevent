@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Marked",
+  "description": "Avance dans un monde de plateformes pour découvrir une courte histoire sur le harcèlement entre frères et sœurs.",
+  "icon": "./icon.png",
+  "previewImage": "./preview.webp",
+  "language": "en"
+}
